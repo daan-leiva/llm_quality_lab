@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+*.coverage
+.coverage.*
+.pytest_cache/
+*.log
+
+# --- Envs / tooling ---
+.venv/
+.venv312/
+env/
+venv/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+
+# --- Project / workspace artifacts ---
+build/
+dist/
+*.egg-info/
+src/*.egg-info/
+
+# ZenML local repo metadata
+.zen/
+
+# MLflow / experiments (if you log locally here; adjust if you store elsewhere)
+mlruns/
+mlartifacts/
+
+# --- Secrets / local config ---
+.env
+.env.*
+*.secret
+*.local
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Jupyter / notebooks ---
+.ipynb_checkpoints/
+.notebook_checkpoints/
+
+# --- OS / misc ---
+.DS_Store
+Thumbs.db
+
+# --- Docker / compose generated stuff (optional) ---
+*.pid

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-quality-lab"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "zenml",
+  "mlflow",
+  "prometheus-client",
+  "pydantic",
+  "pydantic-settings",
+  "sentence-transformers"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff.lint]
+# E,F basic errors
+# I import sorting (so we do not need isort)
+# B flake8-bugbear
+select = ["E", "F", "I", "B"]
+ignore = ["E203", "E501"]
+# for Ruff to fix on the CLI
+# ruff check . --fix
